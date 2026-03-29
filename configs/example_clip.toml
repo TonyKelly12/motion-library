@@ -1,0 +1,35 @@
+# Example per-clip pipeline config for tools/pipeline.py (Phase 3.4)
+
+[input]
+# Path to exported BVH (iClone 8, Euler XYZ, etc.)
+bvh = "raw_bvh/test_nod.bvh"
+
+[output]
+# Base name for binary_clips/<name>.mot and generated C symbols
+clip_name = "test_nod"
+
+# Target playback rate for packed clip (Hz); BVH may be 30 fps
+target_fps = 20
+
+[retarget]
+# Global defaults; per-axis rules go in [[retarget.axis]] entries (Phase 2)
+
+[[retarget.axis]]
+# source_bone = "Head"
+# source_channel = "Yrotation"
+# servo_index = 0
+# deg_min = -45.0
+# deg_max = 45.0
+# invert = false
+# trim_offset_deg = 0.0
+
+[smoothing]
+# method = "moving_average"  # or "savgol"
+# window_size = 5
+
+[deadband]
+# degrees = 0.5
+
+[pack]
+# servo_count set automatically from retarget map unless overridden
+# servo_count = 3
