@@ -40,6 +40,8 @@ Run from `motion-library` with `python -m tools.<name> --help`:
 
 ## Firmware
 
+Arduino-ESP32 uses `src/main.cpp` (C++). Build with PlatformIO:
+
 ```bash
 cd esp32/desk-robot-motion
 pio run
